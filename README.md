@@ -14,9 +14,7 @@ Make a Java JAR self-executing.
 Install with mamba, conda, or run directly with pixi:
 
 ```bash
-pixi exec \
-    -c conda-forge \
-    magicjar --help
+pixi exec -c conda-forge magicjar --help
 ```
 
 ## Introduction
